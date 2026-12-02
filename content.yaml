@@ -221,6 +221,12 @@ github:
   exclude:                     # Nombres de repos que NO quieres mostrar
     - mhernandezw              # (repo especial del README de perfil, si existe)
   overrides:
+    k8s-opentelemetry-stack:
+      featured: true
+      description:
+        es: Arquitectura de observabilidad Full-Stack (Métricas, Logs y Trazas) sobre Kubernetes con OpenTelemetry Collector, Prometheus v3, Loki v3 y Tempo, protegida con NetworkPolicies Zero-Trust e integrada con Grafana MCP para agentes de IA.
+        en: Full-stack Cloud-Native observability architecture (Metrics, Logs & Traces) on Kubernetes using OpenTelemetry Collector, Prometheus v3, Loki v3 and Tempo, hardened with Zero-Trust NetworkPolicies and AI-ready via Grafana MCP.
+      tags: [Kubernetes, OpenTelemetry, Prometheus, Loki, Tempo, Grafana]
     microk8s-local-ai-stack:
       featured: true
       description:
